@@ -1,13 +1,13 @@
 ## Stale Project Report
 
-Generated: 2026-12-15 04:50 UTC
+Generated: 2026-12-21 17:45 UTC
 Threshold: 30 days
 
 | Repository | Last Commit | Status |
 |------------|-------------|--------|
-| KeemWilliams/helix-stax-infra | {"message":"Not Found","documentation_url":"https://docs.github.com/rest/commits/commits#list-commits","status":"404"} (20802d ago) | :red_circle: Stale |
-| KeemWilliams/brandkit | 2026-03-15 (274d ago) | :red_circle: Stale |
-| KeemWilliams/mcp-server-cicd | {"message":"Not Found","documentation_url":"https://docs.github.com/rest/commits/commits#list-commits","status":"404"} (20802d ago) | :red_circle: Stale |
+| KeemWilliams/helix-stax-infra | {"message":"Not Found","documentation_url":"https://docs.github.com/rest/commits/commits#list-commits","status":"404"} (20808d ago) | :red_circle: Stale |
+| KeemWilliams/brandkit | 2026-03-15 (280d ago) | :red_circle: Stale |
+| KeemWilliams/mcp-server-cicd | {"message":"Not Found","documentation_url":"https://docs.github.com/rest/commits/commits#list-commits","status":"404"} (20808d ago) | :red_circle: Stale |
 
 ---
 Active: 0 | Stale: 3
